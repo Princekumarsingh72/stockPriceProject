@@ -1,0 +1,53 @@
+[
+  {
+  "title": "ShareCart",
+  "price": 1950.00,
+  "short_description": "ShareCart is a platform that provides prices, insights, and research data for unlisted shares in India."
+},
+{
+  "title": "UnlistedZone",
+  "price": 1950.00,
+  "short_description": "UnlistedZone is a leading marketplace offering research, analysis, and trading services for unlisted and pre-IPO shares."
+},
+{
+  "title": "Wealth Wisdom India",
+  "price": 1930.00,
+  "short_description": "Wealth Wisdom India offers expert valuations, market insights, and trading support for unlisted and pre-IPO shares."
+},
+{
+  "title": "Altius",
+  "price": 2150.00,
+  "short_description": "Altius provides investment solutions and market analysis for unlisted, pre-IPO, and private equity opportunities."
+},
+{
+  "title": "IncredMoney",
+  "price": 1969.00,
+  "short_description": "IncredMoney offers a secure platform for investing in unlisted shares with updated market prices and detailed company insights."
+},
+  {
+  "title": "Stocx",
+  "price": 1985.00,
+  "short_description": "Stocx offers detailed research reports, valuations, and market updates for unlisted and pre-IPO companies."
+},
+{
+  "title": "TradeUnlisted",
+  "price": 2010.00,
+  "short_description": "TradeUnlisted is a trusted platform for buying and selling unlisted shares with verified pricing and smooth transactions."
+},
+{
+  "title": "Unlisted Assets",
+  "price": 1890.00,
+  "short_description": "Unlisted Assets provides curated investment opportunities in unlisted equities, startups, and pre-IPO companies."
+},
+{
+  "title": "EquityPanda",
+  "price": 2075.00,
+  "short_description": "EquityPanda offers transparent pricing, research, and brokerage services for trading unlisted and privately-held company shares."
+},
+{
+  "title": "Pre-IPO Bazaar",
+  "price": 2030.00,
+  "short_description": "Pre-IPO Bazaar specializes in connecting investors with pre-IPO share opportunities along with expert market insights."
+}
+
+]
